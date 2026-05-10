@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitamax – Health & Organic Products | Thoothukudi, Tamil Nadu</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  🚚 Free delivery across <span>Tamil Nadu</span> on orders above ₹499 &nbsp;|&nbsp; 📍 Based in <span>Thoothukudi</span> &nbsp;|&nbsp; 📞 <span>+91 98765 43210</span>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a class="logo-wrap" href="#">
+      <svg class="logo-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="26" cy="26" r="26" fill="#1a4a2e"/>
+        <path d="M26 10 C26 10, 14 20, 14 30 C14 37 19 42 26 42 C33 42 38 37 38 30 C38 20 26 10 26 10Z" fill="#4caf70"/>
+        <path d="M26 16 C26 16, 18 23 18 30 C18 35 21.5 39 26 39 C30.5 39 34 35 34 30 C34 23 26 16 26 16Z" fill="#2d6e47"/>
+        <path d="M26 22 C26 22, 21 27 21 31 C21 34.5 23.1 37 26 37 C28.9 37 31 34.5 31 31 C31 27 26 22 26 22Z" fill="#7ed4a0"/>
+        <path d="M26 14 L26 40" stroke="rgba(255,255,255,0.25)" stroke-width="1" stroke-dasharray="2 2"/>
+        <path d="M22 20 Q20 26 26 28" stroke="rgba(255,255,255,0.3)" stroke-width="1" fill="none"/>
+        <path d="M30 20 Q32 26 26 28" stroke="rgba(255,255,255,0.3)" stroke-width="1" fill="none"/>
+        <circle cx="26" cy="9" r="2" fill="#c9972e"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-name">Vitamax</span>
+        <span class="logo-tag">Health & Organic</span>
+      </div>
+    </a>
+
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <input type="text" id="searchInput" placeholder="Search products..." class="search-input" onkeyup="searchProducts(this.value)">
+      <button class="btn-search" onclick="toggleSearch()">
+        🔍 Search
+      </button>
+      <button class="btn-wishlist" onclick="openWishlist()">
+        ❤️ Wishlist
+        <span class="wishlist-badge" id="wishlistBadge">0</span>
+      </button>
+      <button class="btn-cart" onclick="openCart()">
+        🛒 Cart
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span>100% Natural & Certified Organic</span>
+      </div>
+      <h1>Nature's Best for<br>Your <em>Health</em> &amp;<br>Wellness</h1>
+      <p>Vitamax brings you premium health and organic products, carefully sourced and trusted by thousands across Tamil Nadu. Pure ingredients, powerful results.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#products" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'}); return false;">Shop Now →</a>
+        <a class="btn-outline-white" href="#about">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">32</div><div class="hero-stat-label">Products</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">10K+</div><div class="hero-stat-label">Happy Customers</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">32</div><div class="hero-stat-label">Districts Served</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Organic health products" loading="eager"/>
+      </div>
+      <div class="hero-card-float">
+        <div class="hero-card-float-label">Today's Top Pick</div>
+        <div class="hero-card-float-val">Ashwagandha Plus</div>
+        <div class="hero-card-float-sub">⭐ 4.9 · 2,341 reviews</div>
+      </div>
+      <div class="hero-tag-float">TN's<br>Trusted<br>Brand 🌿</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item"><div class="trust-icon">🌿</div>100% Natural Ingredients</div>
+    <div class="trust-item"><div class="trust-icon">🔬</div>Lab Tested & Certified</div>
+    <div class="trust-item"><div class="trust-icon">🚚</div>All Tamil Nadu Delivery</div>
+    <div class="trust-item"><div class="trust-icon">🔄</div>Easy 7-Day Returns</div>
+    <div class="trust-item"><div class="trust-icon">💳</div>Secure Payment</div>
+    <div class="trust-item"><div class="trust-icon">📦</div>Same Day Dispatch</div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="section">
+    <div class="section-header">
+      <span class="section-label">Shop by Category</span>
+      <h2 class="section-title">Everything for Your Wellness</h2>
+      <p class="section-sub">Explore our wide range of health and organic products tailored for your needs</p>
+    </div>
+    <div class="categories-grid">
+      <a href="#" class="cat-card active" onclick="filterProducts('all'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=100&q=80" alt="All Products"/>
+        <div class="cat-name">All Products</div>
+        <div class="cat-count">32 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('vitamins'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=100&q=80" alt="Vitamins"/>
+        <div class="cat-name">Vitamins & Supplements</div>
+        <div class="cat-count">6 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('immunity'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1515023115689-589c33041d3c?w=100&q=80" alt="Immunity"/>
+        <div class="cat-name">Immunity Boosters</div>
+        <div class="cat-count">4 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('skin'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=100&q=80" alt="Skin Care"/>
+        <div class="cat-name">Skin & Hair Care</div>
+        <div class="cat-count">2 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('ayurvedic'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1611073615830-9b22b0c0e310?w=100&q=80" alt="Ayurvedic"/>
+        <div class="cat-name">Ayurvedic Herbs</div>
+        <div class="cat-count">8 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('nutrition'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=100&q=80" alt="Nutrition"/>
+        <div class="cat-name">Nutrition & Diet</div>
+        <div class="cat-count">4 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('leaves'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=100&q=80" alt="Leaves Powder"/>
+        <div class="cat-name">Leaves Powder</div>
+        <div class="cat-count">4 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('health'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=100&q=80" alt="Health Products"/>
+        <div class="cat-name">Health Products</div>
+        <div class="cat-count">4 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('leaves'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=100&q=80" alt="Leaves Powder"/>
+        <div class="cat-name">Leaves Powder</div>
+        <div class="cat-count">6 items</div>
+      </a>
+      <a href="#" class="cat-card" onclick="filterProducts('health'); return false;">
+        <img class="cat-icon-img" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=100&q=80" alt="Health Products"/>
+        <div class="cat-name">Health Products</div>
+        <div class="cat-count">12 items</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products-section">
+  <div class="section">
+    <div class="products-header">
+      <div>
+        <span class="section-label">Our Products</span>
+        <h2 class="section-title" style="text-align:left; font-size:30px; margin-top:4px;">Best Sellers</h2>
+      </div>
+      <a href="#" class="view-all">View All Products →</a>
+    </div>
+    <div style="margin-bottom: 24px;">
+      <div class="filter-tabs">
+        <button class="filter-tab active" onclick="setFilter(this,'all')">All</button>
+        <button class="filter-tab" onclick="setFilter(this,'vitamins')">Vitamins</button>
+        <button class="filter-tab" onclick="setFilter(this,'immunity')">Immunity</button>
+        <button class="filter-tab" onclick="setFilter(this,'skin')">Skin Care</button>
+        <button class="filter-tab" onclick="setFilter(this,'ayurvedic')">Ayurvedic</button>
+        <button class="filter-tab" onclick="setFilter(this,'nutrition')">Nutrition</button>
+        <button class="filter-tab" onclick="setFilter(this,'leaves')">Leaves</button>
+        <button class="filter-tab" onclick="setFilter(this,'health')">Health</button>
+      </div>
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <!-- Products rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT BANNER -->
+<section class="banner-section" id="about">
+  <div class="banner-inner">
+    <div>
+      <span class="banner-label">About Vitamax</span>
+      <h2 class="banner-title">Born in <em>Thoothukudi</em>,<br>Trusted Across Tamil Nadu</h2>
+      <p class="banner-desc">Vitamax was founded with a simple mission: to make high-quality, organic health products accessible to every family across Tamil Nadu. We blend ancient Ayurvedic wisdom with modern science, offering everything from traditional herbs to modern supplements, leaves powders, and health products.</p>
+      <div class="banner-features">
+        <div class="banner-feature"><div class="banner-feature-dot"></div>Sourced from certified organic farms</div>
+        <div class="banner-feature"><div class="banner-feature-dot"></div>No harmful chemicals or preservatives</div>
+        <div class="banner-feature"><div class="banner-feature-dot"></div>FSSAI & GMP certified manufacturing</div>
+        <div class="banner-feature"><div class="banner-feature-dot"></div>Delivering to all 32 districts of Tamil Nadu</div>
+      </div>
+      <a class="btn-primary" href="#">Learn Our Story →</a>
+    </div>
+    <div class="banner-right">
+      <div class="banner-card">
+        <div class="banner-card-icon">🌱</div>
+        <div class="banner-card-title">100% Organic Sourcing</div>
+        <div class="banner-card-desc">Every ingredient is carefully selected from certified organic farms in India, ensuring the highest purity standards.</div>
+      </div>
+      <div class="banner-card">
+        <div class="banner-card-icon">🔬</div>
+        <div class="banner-card-title">Science-Backed Formulas</div>
+        <div class="banner-card-desc">Our R&D team works with certified nutritionists and Ayurvedic experts to create products that actually work.</div>
+      </div>
+      <div class="banner-card">
+        <div class="banner-card-icon">❤️</div>
+        <div class="banner-card-title">Loved by 10,000+ Customers</div>
+        <div class="banner-card-desc">From Chennai to Kanyakumari, Vitamax is trusted by thousands of Tamil Nadu families for their daily wellness.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-bg">
+  <div class="section">
+    <div class="section-header">
+      <span class="section-label">Customer Reviews</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Vitamax Ashwagandha capsules have completely transformed my energy levels. I take them daily and feel stronger than ever. Fast delivery to Chennai too!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar-placeholder">RK</div>
+          <div><div class="testi-name">Rajesh Kumar</div><div class="testi-location">📍 Chennai</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I've been using Vitamax vitamin D3 supplements for 3 months. My bone pain is gone and I feel much healthier. Excellent quality organic products!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar-placeholder">PS</div>
+          <div><div class="testi-name">Priya Subramanian</div><div class="testi-location">📍 Coimbatore</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Being from Thoothukudi myself, I'm so proud to use a local brand. Their immunity booster pack helped my whole family during the rainy season!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar-placeholder">MT</div>
+          <div><div class="testi-name">Meenakshi Thilagar</div><div class="testi-location">📍 Thoothukudi</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="delivery-section" id="delivery">
+  <div class="delivery-inner">
+    <div class="section-header">
+      <span class="section-label">Delivery Coverage</span>
+      <h2 class="section-title">We Deliver All Over Tamil Nadu</h2>
+      <p class="section-sub">From our home in Thoothukudi, we ship to all 32 districts of Tamil Nadu. Order by 3 PM for same-day dispatch!</p>
+    </div>
+    <div class="delivery-grid">
+      <div>
+        <div class="delivery-map">
+          <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=600&q=80" alt="Tamil Nadu delivery map" loading="lazy"/>
+        </div>
+      </div>
+      <div class="delivery-info">
+        <h3 style="font-family:'Playfair Display',serif; font-size:24px; color:var(--green-deep); margin-bottom:12px;">Cities We Cover</h3>
+        <p style="font-size:14px; color:var(--text-light); line-height:1.7; margin-bottom:20px;">Free delivery on all orders above ₹499. Same-day dispatch for orders placed before 3 PM. Typically delivered within 1–3 business days.</p>
+        <div class="delivery-cities">
+          <div class="city-tag primary"><div class="city-dot primary"></div>Thoothukudi ★</div>
+          <div class="city-tag"><div class="city-dot"></div>Chennai</div>
+          <div class="city-tag"><div class="city-dot"></div>Coimbatore</div>
+          <div class="city-tag"><div class="city-dot"></div>Madurai</div>
+          <div class="city-tag"><div class="city-dot"></div>Trichy</div>
+          <div class="city-tag"><div class="city-dot"></div>Salem</div>
+          <div class="city-tag"><div class="city-dot"></div>Tirunelveli</div>
+          <div class="city-tag"><div class="city-dot"></div>Erode</div>
+          <div class="city-tag"><div class="city-dot"></div>Vellore</div>
+          <div class="city-tag"><div class="city-dot"></div>Kanyakumari</div>
+          <div class="city-tag"><div class="city-dot"></div>Thanjavur</div>
+          <div class="city-tag"><div class="city-dot"></div>+21 more</div>
+        </div>
+        <div style="margin-top:24px; background:var(--white); border-radius:14px; padding:18px; border:1.5px solid var(--border);">
+          <div style="font-size:13px; font-weight:700; color:var(--green-deep); margin-bottom:10px; text-transform:uppercase; letter-spacing:1px;">Delivery Info</div>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <div style="font-size:13.5px; color:var(--text-mid); display:flex; gap:8px;">✅ <span>Free delivery on orders above <strong>₹499</strong></span></div>
+            <div style="font-size:13.5px; color:var(--text-mid); display:flex; gap:8px;">✅ <span>₹49 flat rate for orders under ₹499</span></div>
+            <div style="font-size:13.5px; color:var(--text-mid); display:flex; gap:8px;">✅ <span>Same-day dispatch before 3 PM</span></div>
+            <div style="font-size:13.5px; color:var(--text-mid); display:flex; gap:8px;">✅ <span>1–3 business days delivery</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter-section" id="contact">
+  <div class="newsletter-inner">
+    <h2>Stay Healthy, Stay Updated 🌿</h2>
+    <p>Get exclusive offers, wellness tips, and be the first to know about new Vitamax products</p>
+    <div class="newsletter-form">
+      <input class="newsletter-input" type="email" placeholder="Enter your email address" id="emailInput"/>
+      <button class="btn-subscribe" onclick="subscribeNewsletter()">Subscribe</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="logo-wrap" style="text-decoration:none;">
+        <svg class="logo-icon" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="26" fill="#2d6e47"/><path d="M26 10 C26 10, 14 20, 14 30 C14 37 19 42 26 42 C33 42 38 37 38 30 C38 20 26 10 26 10Z" fill="#4caf70"/><path d="M26 16 C26 16, 18 23 18 30 C18 35 21.5 39 26 39 C30.5 39 34 35 34 30 C34 23 26 16 26 16Z" fill="#1a4a2e"/><path d="M26 22 C26 22, 21 27 21 31 C21 34.5 23.1 37 26 37 C28.9 37 31 34.5 31 31 C31 27 26 22 26 22Z" fill="#7ed4a0"/><circle cx="26" cy="9" r="2" fill="#c9972e"/></svg>
+        <div class="logo-text"><span class="logo-name">Vitamax</span><span class="logo-tag">Health & Organic</span></div>
+      </div>
+      <p>Premium health and organic products from Thoothukudi, serving all of Tamil Nadu with nature's finest ingredients.</p>
+      <div class="footer-social">
+        <a class="social-btn" href="#" title="Facebook">📘</a>
+        <a class="social-btn" href="#" title="Instagram">📷</a>
+        <a class="social-btn" href="#" title="WhatsApp">💬</a>
+        <a class="social-btn" href="#" title="YouTube">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">All Products</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#delivery">Delivery Info</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#" onclick="showAdminPanel(); return false;" style="color: rgba(255,255,255,0.4); font-size: 12px;">Admin Panel</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Vitamins & Supplements</a></li>
+        <li><a href="#">Immunity Boosters</a></li>
+        <li><a href="#">Skin & Hair Care</a></li>
+        <li><a href="#">Ayurvedic Herbs</a></li>
+        <li><a href="#">Nutrition & Diet</a></li>
+        <li><a href="#">Leaves Powder</a></li>
+        <li><a href="#">Health Products</a></li>
+        <li><a href="#">New Arrivals</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p><strong>📍</strong> 23, Harbour Road, Thoothukudi – 628001, Tamil Nadu</p>
+      <p><strong>📞</strong> +91 98765 43210</p>
+      <p><strong>📧</strong> hello@vitamax.in</p>
+      <p><strong>🕐</strong> Mon–Sat, 9 AM – 7 PM</p>
+      <div style="margin-top:16px; background:rgba(255,255,255,0.07); border-radius:10px; padding:14px; border:1px solid rgba(255,255,255,0.1);">
+        <div style="font-size:12px; color:rgba(255,255,255,0.5); margin-bottom:6px;">FSSAI License No.</div>
+        <div style="font-size:13px; color:rgba(255,255,255,0.8); font-weight:600;">10024033000XXX</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Vitamax Health & Organic. All rights reserved. | Privacy Policy | Terms of Service</p>
+    <div class="footer-payments">
+      <span style="font-size:12px; color:rgba(255,255,255,0.45); margin-right:4px;">We accept:</span>
+      <span class="payment-tag">UPI</span>
+      <span class="payment-tag">Visa</span>
+      <span class="payment-tag">Mastercard</span>
+      <span class="payment-tag">Razorpay</span>
+      <span class="payment-tag">COD</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WISHLIST PANEL -->
+<div class="modal-overlay" id="wishlistOverlay" onclick="if(event.target===this)closeWishlist()">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2>My Wishlist ❤️</h2>
+      <button class="close-btn" onclick="closeWishlist()">✕</button>
+    </div>
+    <div class="cart-items" id="wishlistItems">
+      <div class="cart-empty">Your wishlist is empty<br><span style="font-size:32px">💚</span></div>
+    </div>
+    <div class="cart-footer" id="wishlistFooter" style="display:none">
+      <button class="btn-checkout" onclick="addAllToCart(); closeWishlist(); openCart();">Add All to Cart →</button>
+      <div style="text-align:center; font-size:12px; color:var(--text-light);">Save your favorite products for later</div>
+    </div>
+  </div>
+</div>
+
+<!-- CART PANEL -->
+<div class="modal-overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart 🛒</h2>
+      <button class="close-btn" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">Your cart is empty<br><span style="font-size:32px">🌿</span></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <button class="btn-checkout" onclick="openPayment()">Proceed to Checkout →</button>
+      <div style="text-align:center; font-size:12px; color:var(--text-light);">🔒 Secure SSL encrypted payment</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div class="payment-modal" id="paymentModal" onclick="if(event.target===this)closePayment()">
+  <div class="payment-box">
+    <div id="paymentForm">
+      <h2>Complete Your Order</h2>
+      <div style="background:var(--green-pale); border-radius:12px; padding:14px 16px; margin-bottom:20px; font-size:13.5px; color:var(--green-deep); display:flex; justify-content:space-between; align-items:center;">
+        <span>Order Total</span>
+        <strong id="payTotal" style="font-size:18px;">₹0</strong>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Full Name</label>
+        <input class="form-input" type="text" placeholder="Your name" id="custName"/>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Phone Number</label>
+        <input class="form-input" type="tel" placeholder="+91 XXXXX XXXXX" id="custPhone"/>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Delivery Address</label>
+        <input class="form-input" type="text" placeholder="House no., Street, Area" id="custAddress"/>
+      </div>
+      <div class="form-row-grid">
+        <div class="form-row" style="margin-bottom:0">
+          <label class="form-label">City</label>
+          <input class="form-input" type="text" placeholder="City" id="custCity"/>
+        </div>
+        <div class="form-row" style="margin-bottom:0">
+          <label class="form-label">PIN Code</label>
+          <input class="form-input" type="text" placeholder="600001" id="custPin"/>
+        </div>
+      </div>
+      <div style="margin-top:20px; margin-bottom:12px;">
+        <label class="form-label">Payment Method</label>
+        <div class="payment-methods">
+          <div class="pay-method selected" onclick="selectPayment(this,'upi')">
+            <div class="pay-method-icon">📱</div>UPI / GPay
+          </div>
+          <div class="pay-method" onclick="selectPayment(this,'card')">
+            <div class="pay-method-icon">💳</div>Card
+          </div>
+          <div class="pay-method" onclick="selectPayment(this,'cod')">
+            <div class="pay-method-icon">💵</div>Cash on Delivery
+          </div>
+        </div>
+      </div>
+      <button class="btn-pay" onclick="placeOrder()">🔒 Place Order Securely</button>
+      <div class="secure-note">🔐 Demo: In production, this would integrate with Razorpay/Stripe for real payments</div>
+    </div>
+    <div class="success-screen" id="successScreen">
+      <div class="success-icon">🎉</div>
+      <h3>Order Placed Successfully!</h3>
+      <p>Thank you for choosing Vitamax! Your order has been received and will be dispatched within 24 hours. You'll receive a confirmation SMS on your mobile.</p>
+      <div style="background:var(--green-pale); border-radius:12px; padding:16px; margin:20px 0; font-size:14px; color:var(--green-deep);">
+        <strong>Order #VM<span id="orderId"></span></strong><br>
+        <span style="font-size:12px; color:var(--text-light);">Estimated delivery: 1–3 business days</span>
+      </div>
+      <button class="btn-primary" onclick="closePayment(); closeCart();" style="border:none; cursor:pointer; width:100%; justify-content:center;">Continue Shopping</button>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="payment-modal" id="productModal" onclick="if(event.target===this)closeProductModal()">
+  <div class="product-detail-box">
+    <div class="product-detail-header">
+      <button class="close-btn" onclick="closeProductModal()">✕</button>
+    </div>
+    <div class="product-detail-content" id="productDetailContent">
+      <!-- Product details will be loaded here -->
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<!-- NOTIFICATION -->
+<div class="notif" id="notif">✅ Added to cart!</div>
+
+</body>
+</html>
